@@ -8,19 +8,15 @@ A production-quality frontend application featuring an intelligent chat interfac
 
 ### Desktop View - Split Panel Layout
 ![Desktop View](./public/image-1.png)
-*Full-featured desktop interface with chat panel and file viewer side-by-side*
 
 ### Chat Interface with Streaming
 ![Chat Interface](./public/image-2.png)
-*Real-time token streaming simulation with reasoning and assistant messages*
 
 ### File Viewer with Syntax Highlighting
 ![File Viewer](./public/image-3.png)
-*Monaco Editor powered code viewer with syntax highlighting and file tree navigation*
 
 ### Mobile Responsive Design
 ![Mobile View](./public/image-4.png)
-*Fully responsive mobile interface with tab-based navigation*
 
 ## 🎯 Features
 
@@ -268,19 +264,16 @@ Update `lib/mock-data.ts` and add to the `mockFileTree`:
 
 This project was developed with AI assistance from Anthropic's Claude (Sonnet 4.5) as part of a take-home assignment. The AI was used to:
 
-- **Architecture & Planning**: Initial project structure, component breakdown, hook design
-- **Code Generation**: Majority of TypeScript/React code, Tailwind styling, configuration files
 - **Best Practices**: TypeScript typing, React patterns, accessibility considerations
 - **Documentation**: README structure, inline code comments, architecture explanations
 
 ### Human Contributions
 - Project requirements definition and specifications
-- Design aesthetic choices (EchoCode-inspired theme)
+- Design aesthetic choices
 - Feature prioritization and trade-offs
 - Review and validation of AI-generated code
 - Mobile optimization and spacing adjustments
 
-The goal was to demonstrate how AI tools can be leveraged effectively for rapid, high-quality development while maintaining code clarity and production standards.
 
 ## 📝 Technical Decisions
 
@@ -289,12 +282,6 @@ The goal was to demonstrate how AI tools can be leveraged effectively for rapid,
 - Built-in optimizations (image, font, script loading)
 - File-based routing with layouts
 - Easy API routes for future backend integration
-
-### Why Monaco Editor?
-- Industry-standard (powers VS Code)
-- Excellent TypeScript/JavaScript support
-- Rich API for customization
-- Active maintenance and community
 
 ### Why Mock Streaming?
 - Demonstrates UI/UX patterns without requiring API keys
@@ -331,9 +318,6 @@ ANTHROPIC_API_KEY=sk-ant-...
 
 Add these in Vercel dashboard under Settings → Environment Variables.
 
-## 📜 License
-
-MIT License - Feel free to use this project as a reference or starting point for your own applications.
 
 ## 🙏 Acknowledgments
 
@@ -344,7 +328,3 @@ MIT License - Feel free to use this project as a reference or starting point for
 - **Tailwind CSS** for utility-first styling
 
 ---
-
-**Built with ❤️ for a real company take-home assignment**
-
-For questions or feedback, please refer to the inline code comments or reach out to the repository maintainer.
